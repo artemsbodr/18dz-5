@@ -1,17 +1,17 @@
-const FriendList = ({ items = [] }) => {
+const FriendList = ({ recipes = [] }) => {
     
   return (
     <ul className="friend-list">
-      {items.map((item) => {
+      {recipes.map((recipe) => {
         let statusColor = null
 
-            if (item.status == "isOnline") {
+            if (recipe.status == "isOnline") {
                 statusColor = 'green';
             } else {
                 statusColor = 'red';
             }
         return (
-          <li key={item.id} className="item">
+          <li key={recipe.id} className="item">
             <span 
               className="status" 
               style={{ backgroundColor: statusColor, width: '15px', height: '15px', borderRadius: '50%', display: 'inline-block' }}
